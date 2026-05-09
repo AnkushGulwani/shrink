@@ -1,0 +1,28 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(14px, 2.5vw, 22px) clamp(20px, 5vw, 40px);
+  border-bottom: 0.5px solid #1f1f1f;
+}
+
+.logo {
+  font-size: clamp(16px, 2.5vw, 20px);
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+
+.logo b {
+  font-weight: 700;
+}
+
+.dot {
+  color: #e2e8f0;
+  font-weight: 700;
+}
+
+.badge {
+  font-size: clamp(9px, 1.2vw, 11px);
+  color: #888;
+  letter-spacing: 0.8px;
+}

@@ -1,0 +1,19 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: clamp(0px, 3vw, 48px);
+  background: #060606;
+}
+
+.frame {
+  width: 100%;
+  max-width: 920px;
+  background: #0a0a0a;
+  border-radius: clamp(0px, 2vw, 14px);
+  overflow: hidden;
+  border: 0.5px solid #1a1a1a;
+  box-shadow: 0 0 100px rgba(0, 0, 0, 0.6);
+  animation: fadeSlideUp 0.45s ease both;
+}

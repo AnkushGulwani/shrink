@@ -1,0 +1,24 @@
+.box {
+  margin-top: 12px;
+  border: 0.5px solid #7f1d1d;
+  background: #0f0606;
+  padding: clamp(10px, 1.5vw, 13px) clamp(12px, 2vw, 16px);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  animation: fadeSlideUp 0.2s ease both;
+}
+
+.icon {
+  color: #ef4444;
+  font-size: 11px;
+  flex-shrink: 0;
+  padding-top: 1px;
+}
+
+.msg {
+  font-size: clamp(10px, 1.2vw, 12px);
+  color: #ef4444;
+  font-family: "Space Mono", monospace;
+  line-height: 1.5;
+}

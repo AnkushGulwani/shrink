@@ -1,0 +1,73 @@
+.btnGroup {
+  display: flex;
+  border: 0.5px solid #222;
+  overflow: hidden;
+}
+
+.btn {
+  flex: 1;
+  background: transparent;
+  border: none;
+  border-right: 0.5px solid #222;
+  padding: clamp(8px, 1.2vw, 10px) 0;
+  font-size: clamp(10px, 1.1vw, 11px);
+  color: #888;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  font-family: "Space Mono", monospace;
+  transition: color 0.15s, background 0.15s;
+}
+
+.btn:last-child {
+  border-right: none;
+}
+
+.btn:hover:not(.active) {
+  color: #ccc;
+}
+
+.active {
+  background: #181818;
+  color: #fff;
+}
+
+.subLabels {
+  display: flex;
+  margin-top: 6px;
+}
+
+.sub {
+  flex: 1;
+  font-size: clamp(9px, 0.9vw, 10px);
+  color: #666;
+  text-align: center;
+  font-family: "Space Mono", monospace;
+}
+
+/* On very small screens wrap to 2x2 */
+@media (max-width: 380px) {
+  .btnGroup {
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    flex: 1 1 50%;
+  }
+
+  .btn:nth-child(2) {
+    border-right: none;
+  }
+
+  .btn:nth-child(3) {
+    border-top: 0.5px solid #222;
+  }
+
+  .subLabels {
+    flex-wrap: wrap;
+  }
+
+  .sub {
+    flex: 1 1 50%;
+    padding-top: 2px;
+  }
+}

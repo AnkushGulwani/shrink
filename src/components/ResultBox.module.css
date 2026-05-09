@@ -1,0 +1,69 @@
+.box {
+  margin-top: 12px;
+  border: 0.5px solid #1f1f1f;
+  background: #0f0f0f;
+  padding: clamp(11px, 1.5vw, 14px) clamp(12px, 2vw, 16px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  animation: fadeSlideUp 0.3s ease both;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 8px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  background: #22c55e;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 8px #22c55e66;
+  animation: pulse 2s ease infinite;
+}
+
+.url {
+  font-size: clamp(11px, 1.4vw, 13px);
+  color: #e2e8f0;
+  font-family: "Space Mono", monospace;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.copyBtn {
+  font-size: clamp(9px, 1vw, 11px);
+  color: #999;
+  letter-spacing: 1px;
+  border: 0.5px solid #3a3a3a;
+  padding: clamp(5px, 0.8vw, 6px) clamp(10px, 1.5vw, 14px);
+  background: transparent;
+  cursor: pointer;
+  font-family: "Space Mono", monospace;
+  transition: color 0.2s, border-color 0.2s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.copyBtn:hover {
+  color: #ddd;
+  border-color: #555;
+}
+
+.copied {
+  color: #22c55e !important;
+  border-color: #22c55e44 !important;
+}
+
+@media (max-width: 400px) {
+  .copyBtn {
+    width: 100%;
+    text-align: center;
+  }
+}
